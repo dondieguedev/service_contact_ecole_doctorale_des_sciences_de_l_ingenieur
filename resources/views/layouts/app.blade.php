@@ -113,7 +113,6 @@
         <div class="nav-links">
             <a href="{{ route('dashboard') }}" class="nav-link {{ request()->routeIs('dashboard') ? 'active' : '' }}">Tableau de bord</a>
             <a href="{{ route('messages.index') }}" class="nav-link {{ request()->routeIs('messages.*') ? 'active' : '' }}">Messages</a>
-            <a href="{{ route('membres.index') }}" class="nav-link {{ request()->routeIs('membres.*') ? 'active' : '' }}">Membres</a>
             <a href="{{ route('notifications.index') }}" class="nav-link {{ request()->routeIs('notifications.*') ? 'active' : '' }}">Notifications</a>
             @if(auth()->user()?->role === 'administrateur')
                 <a href="{{ route('config.index') }}" class="nav-link {{ request()->routeIs('config.*') ? 'active' : '' }}">Configuration</a>
