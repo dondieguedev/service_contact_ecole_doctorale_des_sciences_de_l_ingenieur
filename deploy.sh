@@ -2,7 +2,7 @@
 set -euo pipefail
 
 APP_DIR="/home/ubuntu/projets/ED_SDI/contact_service"
-DOMAIN="contact-ed-sdi.epac-uac-optica-chapter.bj"
+DOMAIN="service-contact-ed-sdi.epac-uac-optica-chapter.bj"
 
 cd "$APP_DIR"
 
