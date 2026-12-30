@@ -1,0 +1,19 @@
+name: Deploiement contact_service
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  deploy:
+    name: Deployer sur le serveur
+    runs-on: ubuntu-latest
+    steps:
+      - name: Connexion SSH et deploiement
+        uses: appleboy/ssh-action@v1.0.3
+        with:
+          host: ${{ secrets.VPS_HOST }}
+          username: ${{ secrets.VPS_USER }}
+          key: ${{ secrets.VPS_SSH_KEY }}
+          script: bash /home/ubuntu/projets/ED_SDI/contact_service/deploy.sh
