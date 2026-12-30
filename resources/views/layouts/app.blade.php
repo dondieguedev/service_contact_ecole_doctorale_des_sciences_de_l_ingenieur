@@ -104,7 +104,7 @@
 <nav class="nav">
     <div class="nav-inner">
         <a href="{{ route('dashboard') }}" class="nav-brand">
-            <img src="https://service-attestation-ed-sdi.epac-uac-optica-chapter.bj/logo-edsi.png" alt="ED-SDI">
+            <img src="{{ asset('logo-edsi.png') }}" alt="ED-SDI">
             <div class="nav-brand-text">
                 <p>ED-SDI</p>
                 <p>Contact Service</p>
